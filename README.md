@@ -7,6 +7,6 @@ I built this repo to save my beginner-level programs so I can look back on them 
 ## What's inside
 - `python/` – Python practice programs
 - `cpp/` – C++ practice programs
-- `c/` – C programs
+- `c/` – C practice programs
 ## About me
 Student at LTCE, learning CSE (AI/ML).
