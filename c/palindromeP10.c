@@ -8,9 +8,9 @@ int main()
     char str[100], rev[100];
     
     printf("Enter a string :- ");
-    fgets(str, sizeof(str), stdin);
+    fgets(str, sizeof(str), stdin); //includes whitespace characters unlike scanf
     
-    str[strcspn(str,"\n")] = '\0';
+    str[strcspn(str,"\n")] = '\0'; //strcspn() returns the no. of string characters present in the first string argument that doesn't contain any characters from the second string argument 
     length = strlen(str);
     
     for( i=0; i<length ; i++ ){
@@ -23,7 +23,11 @@ int main()
     
     rev[j] = '\0';
     
-    if(strcmp(str,rev) == 0){
+    if(strcmp(str,rev) == 0){ 
+        //strcmp() 
+        //returns 0 if both strings are equal lexicographically (using ASCII)
+        // returns -ve if str1<str2
+        // returns +ve if str1>str2
     printf("String is a palindrome.");
     }
     else{
